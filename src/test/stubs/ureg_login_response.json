@@ -1,0 +1,45 @@
+{
+  "authentication": {
+    "userDetails": {
+      "ageInd": 5,
+      "age": 24,
+      "groupId": 100,
+      "deliverableInd": 1,
+      "dateFormat": "MM-dd-yyyy HH:mm:ss.SSSS",
+      "custId": 29468190,
+      "userLogin": "vyfkw6pyexlz",
+      "emailAddress": "web.developer.test.0806a@paramount.com",
+      "dateCreated": "08-06-2025 07:08:29.69989",
+      "dateModified": "08-06-2025 07:08:29.69989",
+      "firstName": "Web",
+      "lastName": "Developer",
+      "zip": "90210",
+      "birthDate": "01-01-2001",
+      "uregUuid": "7420ec4d-785a-417e-94dc-53296c40899c",
+      "statusCd": 1,
+      "autoGenUserIdInd": 1,
+      "validEmailInd": 0,
+      "encryptedPid": "Lx6VmVFxqlhbYVOBxgYBwg=="
+    },
+    "success": true,
+    "encryptedPid": "Lx6VmVFxqlhbYVOBxgYBwg==",
+    "lastLockDate": 1754523257000,
+    "lastUnlockDate": 1754523608000,
+    "createDate": 1754522789000,
+    "modifiedDate": 1754523609000,
+    "passwordChangeDate": 1754522789000,
+    "jwts": {
+      "ureg": {
+        "accessToken": "eyJraWQiOiJ2RjhSZ0I0RVljVVJCbFVMcW1LZjVkeW1KM1BsQ3BDbFBSeGtmdVhJWGZVIiwidHlwIjoiSldUIiwiYWxnIjoiUlMyNTYifQ.eyJ1c2VyTG9naW4iOiJ2eWZrdzZweWV4bHoiLCJzdWIiOiIyOTQ2ODE5MCIsImNsaWVudElkIjoic3BvcnR5LWFwaSIsInNjb3BlIjoiIiwiaXNzIjoiaHR0cHM6Ly9zYXBpLXFhLmNic3Nwb3J0cy5jb20iLCJ0b2tlblVzZSI6ImFjY2VzcyIsImV4cCI6MTc1NjIyODMxNywiaWF0IjoxNzU2MTQxOTE3LCJqdGkiOiJlZTIwM2E4ZC0xNTg5LTRjZmUtOTYxMC1kYzBkZTFhOWJlMzcifQ.gEjwLFgaGlu9elRBgpsB2DnodW2WdcRibLrenDXfkA-c2NM2MEmERT01W06STgPx2qs1Z6evBZquQMAeD9jUwdR1PfQuqex6jS55VLHGALjPk7Gt4gQIbNjedDNjtL0sVZyHKmhZkSDKPCH-Ji2dpi2YrIfu2enIhg1TIAM4BezNELQqBfK5xmcgde3uu2pUNiWJQPHkfrPwpqb3vNSoQ-A0b3jmzJoRDcqAkvLcJr0q8gXNfqjoPA4OPapPZ0fKBv5sSb2UHJ5WP4Cj0hTEjeCWSRnfJAuV0Jfrbq8DmZ-DTXq6iDYZp2LC4l-Xt8cv8OUsVMh4jYU_LBocpjQPAQ",
+        "refreshToken": "eyJraWQiOiJ2RjhSZ0I0RVljVVJCbFVMcW1LZjVkeW1KM1BsQ3BDbFBSeGtmdVhJWGZVIiwidHlwIjoiSldUIiwiYWxnIjoiUlMyNTYifQ.eyJ1c2VyTG9naW4iOiJ2eWZrdzZweWV4bHoiLCJzdWIiOiIyOTQ2ODE5MCIsImNsaWVudElkIjoic3BvcnR5LWFwaSIsImlzcyI6Imh0dHBzOi8vc2FwaS1xYS5jYnNzcG9ydHMuY29tIiwidG9rZW5Vc2UiOiJyZWZyZXNoIiwiZXhwIjoxNzg3Njc3OTE3LCJpYXQiOjE3NTYxNDE5MTcsImp0aSI6IjJiYzNmYWUwLTcwNjctNGUzZi1hMWMzLTk3MjVmZjI4ZjVmNSJ9.LhUq5V-zyNSOx9sDVEUxfKlTLFoyWsLo5LGD4XmawhGc8Q2Ei-_lnVbyuGrm-T1SDGa0HvJnxWZJGmGJ5YKo2M_HgO9yQgh4GPnbk0OZoVMiIxc6X6HMiRwPet3T4OKQRbsUum8diMOb_4sDsQ403dnR_UZv3vrCDO3ZCvMSGUOCOhxqQhSp_Tg2_KX9q3GcZOUnjz7hDtAgaV_uT2ON2qr4WpSwb_NQM6P9foE4xuHpu8lyM3Ly-6kM8QCc9qD5vReQoaCSCQfT6V7pTs80nTsL8KPv-zAYB2gED7iPGLHxmzIA9yFWCBySn46eq45d8qSsc3WZZew88YQdgszx2w"
+      },
+      "privacy": {
+        "id": "7c86d3544a74b74727c29ac326cf171ab5d03b47e7937b7a9db95cb58a926197",
+        "accessToken": "eyJraWQiOiJzcG9ydHNsaW5lIiwidHlwIjoiSldUIiwiYWxnIjoiSFMyNTYifQ.eyJpc3MiOiJodHRwczovL3NhcGktcWEuY2Jzc3BvcnRzLmNvbSIsInN1YiI6IjdjODZkMzU0NGE3NGI3NDcyN2MyOWFjMzI2Y2YxNzFhYjVkMDNiNDdlNzkzN2I3YTlkYjk1Y2I1OGE5MjYxOTcifQ.r1gWBa9mDdVwOtgNqCP5zrbU8Ng1d69yzppNfHHhj40"
+      }
+    },
+    "dateFormat": "MM-dd-yyyy HH:mm:ss.SSSS",
+    "cacheDate": "08-25-2025 17:11:57.0406",
+    "tpid": "8R2tQlGk6Cal1Em+Kiyzo2VwQxs6ZGOpkg/UaUaLMmU="
+  }
+}

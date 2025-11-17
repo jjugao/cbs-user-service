@@ -1,0 +1,43 @@
+{
+  "user": {
+    "metaData": {
+      "tpid": "YOjIO4VMkl0eLdY7H6PYc5gzQ/0cZGDjesh5+cMLVJw=",
+      "jwts": {
+        "ureg": {
+          "accessToken": "eyJraWQiOiJ2RjhSZ0I0RVljVVJCbFVMcW1LZjVkeW1KM1BsQ3BDbFBSeGtmdVhJWGZVIiwidHlwIjoiSldUIiwiYWxnIjoiUlMyNTYifQ.eyJ1c2VyTG9naW4iOiJ3OXdsbnZxOTBkbzIiLCJzdWIiOiIyOTQ3NDQ1MSIsImNsaWVudElkIjoic3BvcnR5LWFwaSIsInNjb3BlIjoiIiwiaXNzIjoiaHR0cHM6Ly9zYXBpLXFhLmNic3Nwb3J0cy5jb20iLCJ0b2tlblVzZSI6ImFjY2VzcyIsImV4cCI6MTc1NjIyNzk3NSwiaWF0IjoxNzU2MTQxNTc1LCJqdGkiOiIxM2VlYWM0Yi03NDhjLTQ3OWQtYjQ1NS1hNTg2YmI3NzRjZjYifQ.iItEuuCONKNyO0d5RUibM6U_sxKCcIeuZSLzNpXwMCj14BpeImWl7niM_bNVRbcfs973TKBvejKgwuL7ZoLFmrFSEw-sswqfwneBpS4u0phLFm0UDF1x1t3xCZr1xh8haBEsH6-Y1sr7LQU55qX543NweYYapAZYs-jIB2czqf3yjrle-ntrTCUWGRHjPMPY58zDCMYSTZx_5cUDNdFJc1QI3RHYRvVe29oikPzsx_NwXwxjBxPTf90wkuC_1KwnW9kpMd_vfSfNGSFCadlaCOQ0jIHGUh0tQ0VobQ83OOdHzkgieJPn3l79Gu-wTkacjLj5kc97zq5PrzkEBhhwag",
+          "refreshToken": "eyJraWQiOiJ2RjhSZ0I0RVljVVJCbFVMcW1LZjVkeW1KM1BsQ3BDbFBSeGtmdVhJWGZVIiwidHlwIjoiSldUIiwiYWxnIjoiUlMyNTYifQ.eyJ1c2VyTG9naW4iOiJ3OXdsbnZxOTBkbzIiLCJzdWIiOiIyOTQ3NDQ1MSIsImNsaWVudElkIjoic3BvcnR5LWFwaSIsImlzcyI6Imh0dHBzOi8vc2FwaS1xYS5jYnNzcG9ydHMuY29tIiwidG9rZW5Vc2UiOiJyZWZyZXNoIiwiZXhwIjoxNzg3Njc3NTc1LCJpYXQiOjE3NTYxNDE1NzUsImp0aSI6ImIwOTQ0ODU2LWMyNTktNDUyYS1iNWRlLWVlYzExNzFiM2Y2YSJ9.Aw8e81xKivAj-u4NzEPvY8dgHQ2vuqajvvh5HcoYZbuQkmx3pgefxInJU2F3FqRkk2c9UBoEiUnx96NQkj1a8KQJN_c5bpxqy0U7v2nmk213rAN9x_U1i4QpPVffigO25o9KMb-FaN9gTxFQUm02S6h99ZYy2f_vcvFlwJNIJOPiMgEQ9UQDS5sc0FgyiMa_952M_e9p5t9vy8Ra2UvSUNOV9pTyDIQJeeBdslw1-lnzeiKTCStMf26inIzpOqwh7WkrKQRFhESorsOgFUsYcz_fa7ZeBFYpuYxcTOBgep-RxI7qHPrx7ZXmcqaZHPUsZlprlufiD_HSD2DOBJTJOA"
+        },
+        "privacy": {
+          "id": "fa3627fb9f51ceec82ea26c0200a0bf4bcbb66b755e0e501a0e415aeb2e27e9c",
+          "accessToken": "eyJraWQiOiJzcG9ydHNsaW5lIiwidHlwIjoiSldUIiwiYWxnIjoiSFMyNTYifQ.eyJpc3MiOiJodHRwczovL3NhcGktcWEuY2Jzc3BvcnRzLmNvbSIsInN1YiI6ImZhMzYyN2ZiOWY1MWNlZWM4MmVhMjZjMDIwMGEwYmY0YmNiYjY2Yjc1NWUwZTUwMWEwZTQxNWFlYjJlMjdlOWMifQ.Z1Hw_wyIxbM_OOGJspG9XK7rbqLpe55WDK3Z6ugF9JQ"
+        }
+      }
+    },
+    "custId": 29474451,
+    "details": {
+      "ageInd": 5,
+      "age": 24,
+      "groupId": 100,
+      "deliverableInd": 1,
+      "dateFormat": "MM-dd-yyyy HH:mm:ss.SSSS",
+      "cacheDate": "08-25-2025 17:06:15.0146",
+      "custId": 29474451,
+      "userLogin": "w9wlnvq90do2",
+      "emailAddress": "web.developer.test.08252025.c@paramount.com",
+      "dateCreated": "08-25-2025 01:08:15.47175",
+      "dateModified": "08-25-2025 01:08:15.47175",
+      "firstName": "Web",
+      "lastName": "Developer",
+      "country": "US",
+      "zip": "90210",
+      "gender": "M",
+      "birthDate": "01-01-2001",
+      "uregUuid": "30db0b71-7602-4618-b916-59b25f724e8d",
+      "statusCd": 1,
+      "autoGenUserIdInd": 1,
+      "validEmailInd": 0,
+      "encryptedPid": "tsDOxQLhzQF0GocAv/iAbw=="
+    },
+    "dateFormat": "MM-dd-yyyy HH:mm:ss.SSSS"
+  }
+}
